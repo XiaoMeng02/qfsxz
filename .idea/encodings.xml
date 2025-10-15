@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/css/animate.css" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/css/bootstrap.min.css" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/css/materialdesignicons.min.css" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/css/style.min.css" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/captcha.png" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/gallery" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/img-slide-1.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/img-slide-2.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/img-slide-3.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/img-slide-4.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/img-slide-5.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/login-bg-2.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/login-bg-3.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/login-bg-4.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/login-bg.jpg" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/logo-ico.png" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/logo-sidebar.png" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/images/users" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/Chart.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/bootstrap-colorpicker" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/bootstrap-datepicker" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/bootstrap-datetimepicker" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/bootstrap-notify.min.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/bootstrap.min.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/chosen.jquery.min.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/ion-rangeslider" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/jconfirm" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/jquery-confirm.min.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/jquery-tags-input" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/jquery.bootstrap.wizard.min.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/jquery.min.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/lightyear.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/main.min.js" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/js/perfect-scrollbar.min.js" charset="GBK" />
+  </component>
+</project>

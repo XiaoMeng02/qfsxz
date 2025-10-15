@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xmlns:tx="http://www.springframework.org/schema/tx"
+       xmlns:bean="http://www.springframework.org/schema/bean"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:mvc="http://www.springframework.org/schema/mvc"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/context
+        http://www.springframework.org/schema/context/spring-context.xsd
+        http://www.springframework.org/schema/mvc
+        http://www.springframework.org/schema/mvc/spring-mvc.xsd
+        http://www.springframework.org/schema/tx
+		http://www.springframework.org/schema/tx/spring-tx-4.2.xsd">
+
+    <!--1.spring扫描控制层-->
+    <context:component-scan base-package="com.qf.controller"/>
+
+    <!-- 配置springMvc视图解析器 -->
+    <bean class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+        <!-- 视图路径前缀 -->
+        <property name="prefix" value="/WEB-INF/views/"></property>
+        <!-- 视图路径后缀 -->
+        <property name="suffix" value=".jsp"></property>
+    </bean>
+
+
+    <!-- 配置类型转换器工厂 -->
+    <!-- <bean id="converterService"
+    class="org.springframework.context.support.ConversionServiceFactoryBean">
+        给工厂注入一个新的类型转换器
+        <property name="converters">
+            <array>
+                配置自定义类型转换器
+                <bean class="com.jxcia.converter.StringToDateConverter"></bean>
+            </array>
+        </property>
+    </bean> -->
+
+    <!-- location 表示路径，mapping 表示文件，**表示该目录下的文件以及子目录的文件 -->
+    <!-- <mvc:resources location="/images/" mapping="/images/**"/> -->
+
+    <!-- 把静态资源放给tomcat默认的servlet处理 -->
+    <mvc:default-servlet-handler/>
+
+    <!-- 1.开启注解驱动  注入内置的主键 -->
+    <!-- 2.引用自定义类型转换器 -->
+    <mvc:annotation-driven/>
+
+
+    <!-- 配置文件上传解析器 -->
+    <!-- id 的值是固定的-->
+    <bean id="multipartResolver" class="org.springframework.web.multipart.commons.CommonsMultipartResolver">
+        <!-- 设置上传文件的最大尺寸为 5MB -->
+        <property name="maxUploadSize">
+            <value>5242880</value>
+        </property>
+        <property name="defaultEncoding" value="utf-8"/>
+    </bean>
+
+
+    <!-- 配置拦截器 -->
+    <mvc:interceptors>
+        <mvc:interceptor>
+            <!-- 拦截什么样的路径 -->
+            <mvc:mapping path="/**"/>
+            <!-- 什么路径不拦截 -->
+            <mvc:exclude-mapping path="/loginAdmin"/>
+            <mvc:exclude-mapping path="/creatImage"/>
+            <mvc:exclude-mapping path="/css/*"/>
+            <mvc:exclude-mapping path="/images/*"/>
+            <mvc:exclude-mapping path="/fonts/*"/>
+            <mvc:exclude-mapping path="/js/*"/>
+            <mvc:exclude-mapping path="/upload/*"/>
+            <bean id="loginInterceptor"
+                  class="com.qf.interceptor.LoginInterceptor"></bean>
+        </mvc:interceptor>
+        <mvc:interceptor>
+            <!-- 拦截什么样的路径 -->
+            <mvc:mapping path="/**"/>
+            <!-- 什么路径不拦截 -->
+            <bean id="myInterceptor"
+                  class="com.qf.interceptor.MyInterceptor"></bean>
+        </mvc:interceptor>
+    </mvc:interceptors>
+    <!--注解驱动 -->
+    <mvc:annotation-driven/>
+    <!-- 配置使用SimpleMappingExceptionResolver来映射异常 -->
+    <bean class="org.springframework.web.servlet.handler.SimpleMappingExceptionResolver">
+        <!-- 给异常命名一个别名 -->
+        <property name="exceptionAttribute" value="ex"></property>
+        <property name="exceptionMappings">
+            <props>
+                <!-- 一定要异常的全类名。 表示出现ArrayIndexOutOfBoundsException异常，就跳转到error.jsp视图 -->
+                <prop key="java.lang.ArrayIndexOutOfBoundsException">error</prop>
+            </props>
+        </property>
+    </bean>
+</beans>
